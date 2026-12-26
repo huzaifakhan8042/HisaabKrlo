@@ -1,0 +1,35 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Environment & secret files (commit .env.example only)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*service-account*.json
+*firebase-adminsdk*.json
+
+# Local MCP & editor files
+.mcp.json
+.claude/
+.gemini/
+.vscode/
+.idea/
+
+# Local SQLite database (contains local dev/test data)
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Supabase local temp state
+.supabase/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
